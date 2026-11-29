@@ -17,16 +17,16 @@
   },
   "COLLECTED": {
     "Nov 2026": {
-      "prepayment_count": 143,
-      "prepayment_total": 100699.43,
+      "prepayment_count": 144,
+      "prepayment_total": 102549.27,
       "applied_amount": 3625.73,
       "refunds_issued": 993.41,
-      "net_collected": 99706.02,
-      "still_unused": 96080.29,
+      "net_collected": 101555.86,
+      "still_unused": 97930.13,
       "by_method": {
         "Authorize.net": {
-          "amount": 54881.9,
-          "count": 80
+          "amount": 56731.74,
+          "count": 81
         },
         "Visa": {
           "amount": 32145.6,
@@ -53,8 +53,8 @@
           "count": 6
         }
       },
-      "active_count": 142,
-      "active_total": 98570.91
+      "active_count": 143,
+      "active_total": 100420.75
     }
   },
   "DIRECT": {
