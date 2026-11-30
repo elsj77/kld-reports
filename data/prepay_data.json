@@ -59,9 +59,9 @@
   },
   "DIRECT": {
     "Nov 2026": {
-      "invoice_count": 234,
-      "total": 190065.25,
-      "gst_total": 9050.69,
+      "invoice_count": 241,
+      "total": 205973.88,
+      "gst_total": 9808.25,
       "refund_total": 0.0,
       "service_credit_total": 0.0,
       "services": {
@@ -96,9 +96,9 @@
           "gst": 97.5
         },
         "Property Maintenance": {
-          "revenue": 68666.8,
-          "count": 92,
-          "gst": 3269.79
+          "revenue": 84575.43,
+          "count": 99,
+          "gst": 4027.35
         },
         "Fall Clean-Up": {
           "revenue": 3911.13,
@@ -194,10 +194,10 @@
     }
   },
   "AUDIT": {
-    "invoice_count": 239,
-    "sap_grand_total": 194684.39,
-    "combined_revenue": 194684.39,
-    "combined_gst": 9270.65,
+    "invoice_count": 246,
+    "sap_grand_total": 210593.02,
+    "combined_revenue": 210593.02,
+    "combined_gst": 10028.21,
     "refund_total": 993.41,
     "service_credit_total": 0,
     "refund_rows": [
