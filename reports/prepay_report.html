@@ -3,7 +3,7 @@
 <head>
 <meta charset="UTF-8"/>
 <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
-<title>Payment Report — Kootenay Lawn Doctor (Updated November 30, 2026)</title>
+<title>Payment Report — Kootenay Lawn Doctor (Updated December 1, 2026)</title>
 <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
 <style>
   * { box-sizing: border-box; margin: 0; padding: 0; }
@@ -88,7 +88,7 @@
 </head>
 <body>
 <div class="page">
-  <h1>Payment Report — Kootenay Lawn Doctor (Updated November 30, 2026)</h1>
+  <h1>Payment Report — Kootenay Lawn Doctor (Updated December 1, 2026)</h1>
   <div style="font-size:12px;color:#6b6b6b;margin:-8px 0 16px">FY2026-27 · Nov 1 2026 – Oct 31 2027 · <a href="archive/prepay_FY2025-26.html" style="color:#1154CC">View FY2025-26 archive</a></div>
 
   <div class="report-tabs">
@@ -170,14 +170,14 @@
 </div>
 
 <script>
-// Audit: {"invoice_count": 246, "refund_total": 993.41, "service_credit_total": 0, "combined_revenue": 210593.02, "combined_gst": 10028.21}
+// Audit: {"invoice_count": 356, "refund_total": 993.41, "service_credit_total": 0.0, "combined_revenue": 282383.62, "combined_gst": 13446.74}
 // ── DATA ─────────────────────────────────────────────────────────────────────
 
-const APPLIED = {"Nov 2026":{"invoice_count":5,"total":4619.14,"gst_total":219.96,"refund_total":0.0,"service_credit_total":0.0,"services":{"Property Maintenance":{"revenue":4619.14,"count":5,"gst":219.96}}}};
+const APPLIED = {"Nov 2026":{"invoice_count":16,"total":7877.04,"gst_total":375.09,"refund_total":0.0,"service_credit_total":0.0,"services":{"Property Maintenance":{"revenue":7877.04,"count":16,"gst":375.09}}},"Dec 2026":{"invoice_count":0,"total":0.0,"gst_total":0.0,"refund_total":0.0,"service_credit_total":0.0,"services":{}}};
 
-const COLLECTED = {"Nov 2026":{"prepayment_count":144,"prepayment_total":102549.27,"applied_amount":3625.73,"refunds_issued":993.41,"net_collected":101555.86,"still_unused":97930.13,"by_method":{"Authorize.net":{"amount":56731.74,"count":81},"Visa":{"amount":32145.6,"count":41},"MasterCard":{"amount":1050.0,"count":2},"Cash":{"amount":4.0,"count":4},"Terminal Payment":{"amount":2793.0,"count":1},"E-Transfer":{"amount":4041.1,"count":9},"Cheque":{"amount":5783.83,"count":6}},"active_count":143,"active_total":100420.75}};
+const COLLECTED = {"Nov 2026":{"prepayment_count":148,"prepayment_total":106937.75,"applied_amount":6883.63,"refunds_issued":993.41,"net_collected":105944.34,"still_unused":99060.71,"by_method":{"Authorize.net":{"amount":59295.58,"count":83},"Visa":{"amount":32555.1,"count":42},"MasterCard":{"amount":1050.0,"count":2},"Cash":{"amount":4.0,"count":4},"Terminal Payment":{"amount":2793.0,"count":1},"E-Transfer":{"amount":5456.24,"count":10},"Cheque":{"amount":5783.83,"count":6}},"active_count":147,"active_total":104809.23},"Dec 2026":{"prepayment_count":0,"prepayment_total":0.0,"applied_amount":0.0,"refunds_issued":0.0,"net_collected":0.0,"still_unused":0.0,"by_method":{},"active_count":0,"active_total":0.0}};
 
-const DIRECT = {"Nov 2026":{"invoice_count":241,"total":205973.88,"gst_total":9808.25,"refund_total":0.0,"service_credit_total":0.0,"services":{"Mowing - Elk Valley":{"revenue":1137.0,"count":10,"gst":54.14},"(Unknown)":{"revenue":0.0,"count":97,"gst":0.0},"Mowing - Weekly Schedule":{"revenue":619.5,"count":4,"gst":29.5},"Aeration - Fall":{"revenue":2614.5,"count":3,"gst":124.5},"Fall Granular Fertilizer":{"revenue":3647.9,"count":11,"gst":173.71},"Irrigation System Winterize":{"revenue":2047.49,"count":11,"gst":97.5},"Property Maintenance":{"revenue":84575.43,"count":99,"gst":4027.35},"Fall Clean-Up":{"revenue":3911.13,"count":13,"gst":186.25},"Education Services":{"revenue":1260.0,"count":1,"gst":60.0},"Supply & Install Sod":{"revenue":5054.18,"count":1,"gst":240.68},"Irrigation System Upgrade":{"revenue":1769.51,"count":1,"gst":84.26},"Property Assessment":{"revenue":204.75,"count":1,"gst":9.75},"Invasive Weed Application":{"revenue":525.0,"count":1,"gst":25.0},"Snow Removal - Shovel":{"revenue":645.92,"count":3,"gst":30.76},"General Clean Up - Landscape":{"revenue":215.21,"count":1,"gst":10.25},"Snow Removal - Plow":{"revenue":1180.34,"count":1,"gst":56.21},"Pre-Snow Season Inspection":{"revenue":0.0,"count":1,"gst":0.0},"Snow Removal - On-Site Ice Melt Tote":{"revenue":157.5,"count":1,"gst":7.5},"Supply & Install Topsoil":{"revenue":35826.22,"count":2,"gst":1706.01},"Supply & Install Trees/Shrubs":{"revenue":5478.9,"count":1,"gst":260.9},"Irrigation System Repair":{"revenue":2072.7,"count":1,"gst":98.7},"Irrigation System Installation":{"revenue":7468.65,"count":1,"gst":355.65},"Earthworks Service - Misc.":{"revenue":19384.22,"count":2,"gst":923.06},"Drainage - French Drain Installation":{"revenue":16342.26,"count":1,"gst":778.2},"Drainage - Backfill & Surface Aggregate":{"revenue":9835.56,"count":1,"gst":468.36}}}};
+const DIRECT = {"Nov 2026":{"invoice_count":340,"total":274506.58,"gst_total":13071.65,"refund_total":0.0,"service_credit_total":0.0,"services":{"Mowing - Elk Valley":{"revenue":1137.0,"count":10,"gst":54.14},"(Unknown)":{"revenue":0.0,"count":102,"gst":0.0},"Mowing - Weekly Schedule":{"revenue":619.5,"count":4,"gst":29.5},"Aeration - Fall":{"revenue":2614.5,"count":3,"gst":124.5},"Fall Granular Fertilizer":{"revenue":3647.9,"count":11,"gst":173.71},"Irrigation System Winterize":{"revenue":2047.49,"count":11,"gst":97.5},"Property Maintenance":{"revenue":148714.71,"count":185,"gst":7081.53},"Fall Clean-Up":{"revenue":3911.13,"count":13,"gst":186.25},"Education Services":{"revenue":1260.0,"count":1,"gst":60.0},"Supply & Install Sod":{"revenue":5054.18,"count":1,"gst":240.68},"Irrigation System Upgrade":{"revenue":1769.51,"count":1,"gst":84.26},"Property Assessment":{"revenue":204.75,"count":1,"gst":9.75},"Invasive Weed Application":{"revenue":525.0,"count":1,"gst":25.0},"Snow Removal - Shovel":{"revenue":1186.86,"count":5,"gst":56.52},"General Clean Up - Landscape":{"revenue":215.21,"count":1,"gst":10.25},"Snow Removal - Plow":{"revenue":4930.31,"count":6,"gst":234.79},"Pre-Snow Season Inspection":{"revenue":0.0,"count":1,"gst":0.0},"Snow Removal - On-Site Ice Melt Tote":{"revenue":157.5,"count":1,"gst":7.5},"General Labour":{"revenue":102.51,"count":1,"gst":4.88},"Supply & Install Topsoil":{"revenue":35826.22,"count":2,"gst":1706.01},"Supply & Install Trees/Shrubs":{"revenue":5478.9,"count":1,"gst":260.9},"Irrigation System Repair":{"revenue":2072.7,"count":1,"gst":98.7},"Irrigation System Installation":{"revenue":7468.65,"count":1,"gst":355.65},"Earthworks Service - Misc.":{"revenue":19384.22,"count":2,"gst":923.06},"Drainage - French Drain Installation":{"revenue":16342.26,"count":1,"gst":778.2},"Drainage - Backfill & Surface Aggregate":{"revenue":9835.56,"count":1,"gst":468.36}}},"Dec 2026":{"invoice_count":0,"total":0.0,"gst_total":0.0,"refund_total":0.0,"service_credit_total":0.0,"services":{}}};
 
 const DONUT_COLORS = {
   "American Express":"#8b6914","Cash":"#b5a080","Cheque":"#8b7355",
@@ -185,14 +185,14 @@ const DONUT_COLORS = {
   "MasterCard":"#6b4c2a","Terminal Payment":"#d4a96a","Visa":"#4a3728"
 };
 
-const ALL_MONTHS = ["Nov 2026"];
-const QUARTERS = {"Q1 2026 (Jan 1–Mar 31)": [], "Q2 2026 (Apr 1–Jun 30)": [], "Q3 2026 (Jul 1–Sep 30)": [], "Q4 2026 (Oct 1–Dec 31)": ["Nov 2026"]};
+const ALL_MONTHS = ["Nov 2026", "Dec 2026"];
+const QUARTERS = {"Q1 2026 (Jan 1–Mar 31)": [], "Q2 2026 (Apr 1–Jun 30)": [], "Q3 2026 (Jul 1–Sep 30)": [], "Q4 2026 (Oct 1–Dec 31)": ["Nov 2026", "Dec 2026"]};
 const QUARTER_KEYS = Object.keys(QUARTERS);
 
 // ── State ────────────────────────────────────────────────────────────────────
 let currentReport = 'prepay';
 let currentPeriod = 'monthly';
-let currentTab    = 'Nov 2026';
+let currentTab    = 'Dec 2026';
 let barChart = null, donutChart = null, stackChart = null, trendChart = null;
 
 // ── Helpers ──────────────────────────────────────────────────────────────────
