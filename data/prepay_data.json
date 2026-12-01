@@ -1,36 +1,44 @@
 {
   "APPLIED": {
     "Nov 2026": {
-      "invoice_count": 5,
-      "total": 4619.14,
-      "gst_total": 219.96,
+      "invoice_count": 16,
+      "total": 7877.04,
+      "gst_total": 375.09,
       "refund_total": 0.0,
       "service_credit_total": 0.0,
       "services": {
         "Property Maintenance": {
-          "revenue": 4619.14,
-          "count": 5,
-          "gst": 219.96
+          "revenue": 7877.04,
+          "count": 16,
+          "gst": 375.09
         }
       }
+    },
+    "Dec 2026": {
+      "invoice_count": 0,
+      "total": 0.0,
+      "gst_total": 0.0,
+      "refund_total": 0.0,
+      "service_credit_total": 0.0,
+      "services": {}
     }
   },
   "COLLECTED": {
     "Nov 2026": {
-      "prepayment_count": 144,
-      "prepayment_total": 102549.27,
-      "applied_amount": 3625.73,
+      "prepayment_count": 148,
+      "prepayment_total": 106937.75,
+      "applied_amount": 6883.63,
       "refunds_issued": 993.41,
-      "net_collected": 101555.86,
-      "still_unused": 97930.13,
+      "net_collected": 105944.34,
+      "still_unused": 99060.71,
       "by_method": {
         "Authorize.net": {
-          "amount": 56731.74,
-          "count": 81
+          "amount": 59295.58,
+          "count": 83
         },
         "Visa": {
-          "amount": 32145.6,
-          "count": 41
+          "amount": 32555.1,
+          "count": 42
         },
         "MasterCard": {
           "amount": 1050.0,
@@ -45,23 +53,34 @@
           "count": 1
         },
         "E-Transfer": {
-          "amount": 4041.1,
-          "count": 9
+          "amount": 5456.24,
+          "count": 10
         },
         "Cheque": {
           "amount": 5783.83,
           "count": 6
         }
       },
-      "active_count": 143,
-      "active_total": 100420.75
+      "active_count": 147,
+      "active_total": 104809.23
+    },
+    "Dec 2026": {
+      "prepayment_count": 0,
+      "prepayment_total": 0.0,
+      "applied_amount": 0.0,
+      "refunds_issued": 0.0,
+      "net_collected": 0.0,
+      "still_unused": 0.0,
+      "by_method": {},
+      "active_count": 0,
+      "active_total": 0.0
     }
   },
   "DIRECT": {
     "Nov 2026": {
-      "invoice_count": 241,
-      "total": 205973.88,
-      "gst_total": 9808.25,
+      "invoice_count": 340,
+      "total": 274506.58,
+      "gst_total": 13071.65,
       "refund_total": 0.0,
       "service_credit_total": 0.0,
       "services": {
@@ -72,7 +91,7 @@
         },
         "(Unknown)": {
           "revenue": 0.0,
-          "count": 97,
+          "count": 102,
           "gst": 0.0
         },
         "Mowing - Weekly Schedule": {
@@ -96,9 +115,9 @@
           "gst": 97.5
         },
         "Property Maintenance": {
-          "revenue": 84575.43,
-          "count": 99,
-          "gst": 4027.35
+          "revenue": 148714.71,
+          "count": 185,
+          "gst": 7081.53
         },
         "Fall Clean-Up": {
           "revenue": 3911.13,
@@ -131,9 +150,9 @@
           "gst": 25.0
         },
         "Snow Removal - Shovel": {
-          "revenue": 645.92,
-          "count": 3,
-          "gst": 30.76
+          "revenue": 1186.86,
+          "count": 5,
+          "gst": 56.52
         },
         "General Clean Up - Landscape": {
           "revenue": 215.21,
@@ -141,9 +160,9 @@
           "gst": 10.25
         },
         "Snow Removal - Plow": {
-          "revenue": 1180.34,
-          "count": 1,
-          "gst": 56.21
+          "revenue": 4930.31,
+          "count": 6,
+          "gst": 234.79
         },
         "Pre-Snow Season Inspection": {
           "revenue": 0.0,
@@ -154,6 +173,11 @@
           "revenue": 157.5,
           "count": 1,
           "gst": 7.5
+        },
+        "General Labour": {
+          "revenue": 102.51,
+          "count": 1,
+          "gst": 4.88
         },
         "Supply & Install Topsoil": {
           "revenue": 35826.22,
@@ -191,15 +215,23 @@
           "gst": 468.36
         }
       }
+    },
+    "Dec 2026": {
+      "invoice_count": 0,
+      "total": 0.0,
+      "gst_total": 0.0,
+      "refund_total": 0.0,
+      "service_credit_total": 0.0,
+      "services": {}
     }
   },
   "AUDIT": {
-    "invoice_count": 246,
-    "sap_grand_total": 210593.02,
-    "combined_revenue": 210593.02,
-    "combined_gst": 10028.21,
+    "invoice_count": 356,
+    "sap_grand_total": 282383.62,
+    "combined_revenue": 282383.62,
+    "combined_gst": 13446.74,
     "refund_total": 993.41,
-    "service_credit_total": 0,
+    "service_credit_total": 0.0,
     "refund_rows": [
       {
         "date": "2026-11-01",
@@ -234,6 +266,312 @@
     ],
     "service_credit_rows": [],
     "detail_errors": [],
+    "out_of_window": [
+      {
+        "invoice": "140574",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Ratuski, Peter",
+        "total": 139.1,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140579",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Russ Barss",
+        "total": 86.29,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140644",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Laurie Middle School",
+        "total": 0.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140668",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Jack & Catherine Bull",
+        "total": 155.59,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140690",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Pinewood Elementary School",
+        "total": 2310.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140703",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Antonio, Ron",
+        "total": 94.5,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140736",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Strata Plan NEP2417",
+        "total": 160.63,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140745",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Lindsay Alcock",
+        "total": 136.95,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140763",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Mount Baker Secondary",
+        "total": 3045.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140781",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Semeniuk, Lisa",
+        "total": 199.5,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140844",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Starbucks/Fernie Mountain Spirits",
+        "total": 97.45,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140854",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Snow Valley Strata Management - Mountainview Estates - N14",
+        "total": 704.1,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140881",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Fiorentino, John",
+        "total": 168.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140885",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Masson, Jo-Ann",
+        "total": 147.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140908",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Allison Polacik",
+        "total": 144.47,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140916",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Rogers, Lou",
+        "total": 168.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140925",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Carpenter, Jackie",
+        "total": 84.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140974",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Twarowski, Janine",
+        "total": 126.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140982",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Mountain Shadows Mobile Home Park",
+        "total": 111.02,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "140989",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Neufeld,Chad",
+        "total": 529.11,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141017",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Byrne, Shawn & Natalie Jelmi",
+        "total": 126.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141021",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Kurtis & Susan Olney",
+        "total": 85.24,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141071",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Torres, Caroline",
+        "total": 126.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141082",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Schrader, Richard & Maggie",
+        "total": 0.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141089",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Zorn, Kathryn",
+        "total": 168.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141120",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Sparwood RCMP",
+        "total": 0.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141122",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Evanchu, Bev",
+        "total": 126.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141137",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Kootenay Lawn Doctor Inc.",
+        "total": 0.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141160",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Visentin, Paul and Mance",
+        "total": 0.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141185",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Phillips, Nic & April",
+        "total": 126.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141191",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Breeden, Elaine",
+        "total": 147.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141492",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Facility Plus",
+        "total": 0.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141494",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "The Timbers",
+        "total": 365.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141497",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Lordco",
+        "total": 1165.82,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141518",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Atkinsrealis Canada Inc",
+        "total": 1180.34,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141520",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Canada Post - Sparwood",
+        "total": 1540.35,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141544",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Wynveen, Yoomi",
+        "total": 0.0,
+        "bucketed_as": "Nov 2026"
+      },
+      {
+        "invoice": "141545",
+        "date": "2026-10-31",
+        "row_month": "Oct 2026",
+        "client": "Wynveen, Yoomi",
+        "total": 399.68,
+        "bucketed_as": "Nov 2026"
+      }
+    ],
     "contract_version": "2026-10-14.1",
     "refund_source": "verified_invoice_refund_lines",
     "prepay_classification": "prepayment_applied_invoices_display_only",
