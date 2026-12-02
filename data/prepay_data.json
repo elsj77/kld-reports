@@ -1,16 +1,26 @@
 {
   "APPLIED": {
     "Nov 2026": {
-      "invoice_count": 16,
-      "total": 7877.04,
-      "gst_total": 375.09,
+      "invoice_count": 19,
+      "total": 8768.68,
+      "gst_total": 417.55,
       "refund_total": 0.0,
       "service_credit_total": 0.0,
       "services": {
         "Property Maintenance": {
-          "revenue": 7877.04,
-          "count": 16,
-          "gst": 375.09
+          "revenue": 8128.25,
+          "count": 17,
+          "gst": 387.05
+        },
+        "Snow Removal - Shovel": {
+          "revenue": 270.46,
+          "count": 1,
+          "gst": 12.88
+        },
+        "Snow Removal - Plow": {
+          "revenue": 369.97,
+          "count": 1,
+          "gst": 17.62
         }
       }
     },
@@ -25,20 +35,20 @@
   },
   "COLLECTED": {
     "Nov 2026": {
-      "prepayment_count": 148,
-      "prepayment_total": 106937.75,
-      "applied_amount": 6883.63,
+      "prepayment_count": 149,
+      "prepayment_total": 108193.81,
+      "applied_amount": 7504.81,
       "refunds_issued": 993.41,
-      "net_collected": 105944.34,
-      "still_unused": 99060.71,
+      "net_collected": 107200.4,
+      "still_unused": 99695.59,
       "by_method": {
         "Authorize.net": {
           "amount": 59295.58,
           "count": 83
         },
         "Visa": {
-          "amount": 32555.1,
-          "count": 42
+          "amount": 33811.16,
+          "count": 43
         },
         "MasterCard": {
           "amount": 1050.0,
@@ -61,26 +71,39 @@
           "count": 6
         }
       },
-      "active_count": 147,
-      "active_total": 104809.23
+      "active_count": 148,
+      "active_total": 106065.29
     },
     "Dec 2026": {
-      "prepayment_count": 0,
-      "prepayment_total": 0.0,
-      "applied_amount": 0.0,
+      "prepayment_count": 4,
+      "prepayment_total": 2401.96,
+      "applied_amount": 270.46,
       "refunds_issued": 0.0,
-      "net_collected": 0.0,
-      "still_unused": 0.0,
-      "by_method": {},
-      "active_count": 0,
-      "active_total": 0.0
+      "net_collected": 2401.96,
+      "still_unused": 2131.5,
+      "by_method": {
+        "Authorize.net": {
+          "amount": 1092.0,
+          "count": 2
+        },
+        "MasterCard": {
+          "amount": 1039.5,
+          "count": 1
+        },
+        "Visa": {
+          "amount": 270.46,
+          "count": 1
+        }
+      },
+      "active_count": 3,
+      "active_total": 2131.5
     }
   },
   "DIRECT": {
     "Nov 2026": {
-      "invoice_count": 340,
-      "total": 274506.58,
-      "gst_total": 13071.65,
+      "invoice_count": 372,
+      "total": 276749.62,
+      "gst_total": 13178.46,
       "refund_total": 0.0,
       "service_credit_total": 0.0,
       "services": {
@@ -91,7 +114,7 @@
         },
         "(Unknown)": {
           "revenue": 0.0,
-          "count": 102,
+          "count": 126,
           "gst": 0.0
         },
         "Mowing - Weekly Schedule": {
@@ -115,9 +138,9 @@
           "gst": 97.5
         },
         "Property Maintenance": {
-          "revenue": 148714.71,
-          "count": 185,
-          "gst": 7081.53
+          "revenue": 146131.88,
+          "count": 182,
+          "gst": 6958.54
         },
         "Fall Clean-Up": {
           "revenue": 3911.13,
@@ -150,9 +173,9 @@
           "gst": 25.0
         },
         "Snow Removal - Shovel": {
-          "revenue": 1186.86,
-          "count": 5,
-          "gst": 56.52
+          "revenue": 2453.6,
+          "count": 20,
+          "gst": 116.84
         },
         "General Clean Up - Landscape": {
           "revenue": 215.21,
@@ -160,9 +183,9 @@
           "gst": 10.25
         },
         "Snow Removal - Plow": {
-          "revenue": 4930.31,
-          "count": 6,
-          "gst": 234.79
+          "revenue": 5535.79,
+          "count": 7,
+          "gst": 263.62
         },
         "Pre-Snow Season Inspection": {
           "revenue": 0.0,
@@ -213,6 +236,11 @@
           "revenue": 9835.56,
           "count": 1,
           "gst": 468.36
+        },
+        "Snow Removal - Sanding": {
+          "revenue": 2953.65,
+          "count": 12,
+          "gst": 140.65
         }
       }
     },
@@ -226,10 +254,10 @@
     }
   },
   "AUDIT": {
-    "invoice_count": 356,
-    "sap_grand_total": 282383.62,
-    "combined_revenue": 282383.62,
-    "combined_gst": 13446.74,
+    "invoice_count": 391,
+    "sap_grand_total": 285518.3,
+    "combined_revenue": 285518.3,
+    "combined_gst": 13596.01,
     "refund_total": 993.41,
     "service_credit_total": 0.0,
     "refund_rows": [
@@ -529,14 +557,6 @@
         "row_month": "Oct 2026",
         "client": "The Timbers",
         "total": 365.0,
-        "bucketed_as": "Nov 2026"
-      },
-      {
-        "invoice": "141497",
-        "date": "2026-10-31",
-        "row_month": "Oct 2026",
-        "client": "Lordco",
-        "total": 1165.82,
         "bucketed_as": "Nov 2026"
       },
       {
