@@ -1,32 +1,32 @@
 {
-  "release_version": "20261202T130844Z-5e4f7f9",
-  "generated_at": "2026-12-02T13:08:44Z",
+  "release_version": "20261203T130817Z-d23a962",
+  "generated_at": "2026-12-03T13:08:17Z",
   "contract_version": "2026-10-14.1",
   "source_repository": "elsj77/kld-automations",
-  "source_commit": "5e4f7f94c75dccc2436099301dca86221471b4a1",
+  "source_commit": "d23a962c24459a1072978d7be1e9fd008a312ef3",
   "publication_mode": "validated_pull_request",
   "artifacts": {
     "data/prepay_data.json": {
-      "sha256": "cca93fa3cfba34b43360a6557a54ef5f7a2cdd887069d6c87959dcdc59e5ed97",
-      "size_bytes": 14990
+      "sha256": "e793a93637cd39121d1c8cddc62d78e789737308a7d7f15675117f6cd764af9b",
+      "size_bytes": 15554
     },
     "prepay_report.html": {
-      "sha256": "279bc7b48ed6b6deda6d16b0a791cec96881c6200132388dd8904e13ca8a6806",
-      "size_bytes": 38098
+      "sha256": "3e976e6fbf6302fdc8b74113f79513aad4b676f229089a81c8ab6cae57e2640d",
+      "size_bytes": 38391
     },
     "index.html": {
-      "sha256": "279bc7b48ed6b6deda6d16b0a791cec96881c6200132388dd8904e13ca8a6806",
-      "size_bytes": 38098
+      "sha256": "3e976e6fbf6302fdc8b74113f79513aad4b676f229089a81c8ab6cae57e2640d",
+      "size_bytes": 38391
     },
     "reports/prepay_report.html": {
-      "sha256": "279bc7b48ed6b6deda6d16b0a791cec96881c6200132388dd8904e13ca8a6806",
-      "size_bytes": 38098
+      "sha256": "3e976e6fbf6302fdc8b74113f79513aad4b676f229089a81c8ab6cae57e2640d",
+      "size_bytes": 38391
     }
   },
   "accounting_controls": {
-    "invoice_count": 391,
-    "combined_revenue": 285518.3,
-    "combined_gst": 13596.01,
+    "invoice_count": 420,
+    "combined_revenue": 292453.15,
+    "combined_gst": 13926.24,
     "refund_total": 993.41,
     "service_credit_total": 0.0
   }
