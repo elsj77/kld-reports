@@ -9,6 +9,14 @@ on:
       - 'prepay_report.html'
       - 'reports/prepay_report.html'
       - 'release_manifest.json'
+  # pull_request_target runs on this repo never start (startup_failure, reproduced
+  # 2026-12-11), which left the required "live-payment-report-contract" check
+  # unreported and blocked every publish PR from Dec 3 onward. The publisher pushes
+  # the release branch before opening its PR, so running on that push attaches the
+  # same check context to the same commit the PR points at.
+  push:
+    branches:
+      - 'payment-report/release-**'
   workflow_dispatch:
 
 permissions:
@@ -27,10 +35,10 @@ jobs:
         with:
           ref: main
           path: validator
-      - name: Checkout pull request candidate
+      - name: Checkout candidate revision
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha }}
+          ref: ${{ github.event.pull_request.head.sha || github.sha }}
           path: candidate
       - name: Validate candidate accounting contract, embedded data, and checksums
         run: python validator/scripts/validate_live_payment_report.py candidate
