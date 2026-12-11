@@ -1,19 +1,13 @@
 name: Live Payment Report Contract
 
+# Runs on the release-branch push rather than pull_request_target.
+# pull_request_target runs never start on this repo (startup_failure, reproduced
+# 2026-12-11 against PRs #113/#114 and the reopened #114, while workflow_dispatch
+# and push both succeed). That left the required "live-payment-report-contract"
+# check unreported, blocked every publish PR from #112 onward, and emailed a
+# failure every morning. The publisher pushes the release branch before opening
+# its PR, so this reports the same check context on the same commit.
 on:
-  pull_request_target:
-    branches: [main]
-    paths:
-      - 'data/prepay_data.json'
-      - 'index.html'
-      - 'prepay_report.html'
-      - 'reports/prepay_report.html'
-      - 'release_manifest.json'
-  # pull_request_target runs on this repo never start (startup_failure, reproduced
-  # 2026-12-11), which left the required "live-payment-report-contract" check
-  # unreported and blocked every publish PR from Dec 3 onward. The publisher pushes
-  # the release branch before opening its PR, so running on that push attaches the
-  # same check context to the same commit the PR points at.
   push:
     branches:
       - 'payment-report/release-**'
@@ -28,8 +22,8 @@ jobs:
     runs-on: ubuntu-latest
     timeout-minutes: 5
     steps:
-      # pull_request_target intentionally loads this workflow and validator from
-      # protected main, while candidate files are checked out into /candidate.
+      # Always load the validator from protected main, never from the candidate,
+      # so a candidate cannot weaken the accounting contract it is checked against.
       - name: Checkout immutable validator from main
         uses: actions/checkout@v4
         with:
@@ -38,7 +32,7 @@ jobs:
       - name: Checkout candidate revision
         uses: actions/checkout@v4
         with:
-          ref: ${{ github.event.pull_request.head.sha || github.sha }}
+          ref: ${{ github.sha }}
           path: candidate
       - name: Validate candidate accounting contract, embedded data, and checksums
         run: python validator/scripts/validate_live_payment_report.py candidate
