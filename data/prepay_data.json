@@ -112,8 +112,8 @@
   "DIRECT": {
     "Nov 2026": {
       "invoice_count": 255,
-      "total": 212153.59,
-      "gst_total": 10102.53,
+      "total": 212208.19,
+      "gst_total": 10105.13,
       "refund_total": 0.0,
       "service_credit_total": 0.0,
       "services": {
@@ -148,9 +148,9 @@
           "gst": 97.5
         },
         "Property Maintenance": {
-          "revenue": 83409.61,
+          "revenue": 83464.21,
           "count": 98,
-          "gst": 3971.83
+          "gst": 3974.43
         },
         "Fall Clean-Up": {
           "revenue": 3911.13,
@@ -255,36 +255,36 @@
       }
     },
     "Dec 2026": {
-      "invoice_count": 307,
-      "total": 126533.13,
-      "gst_total": 6025.38,
+      "invoice_count": 397,
+      "total": 131095.12,
+      "gst_total": 6242.63,
       "refund_total": 0.0,
       "service_credit_total": 0.0,
       "services": {
         "Property Maintenance": {
-          "revenue": 69542.55,
+          "revenue": 69597.15,
           "count": 90,
-          "gst": 3311.5
+          "gst": 3314.1
         },
         "Snow Removal - Plow": {
-          "revenue": 10065.4,
-          "count": 25,
-          "gst": 479.34
+          "revenue": 13506.0,
+          "count": 45,
+          "gst": 643.2
         },
         "Snow Removal - Shovel": {
-          "revenue": 1879.34,
-          "count": 29,
-          "gst": 89.49
+          "revenue": 2400.13,
+          "count": 40,
+          "gst": 114.28
         },
         "(Unknown)": {
           "revenue": 0.0,
-          "count": 162,
+          "count": 226,
           "gst": 0.0
         },
         "Snow Removal - Sanding": {
-          "revenue": 5287.81,
-          "count": 28,
-          "gst": 251.81
+          "revenue": 5833.81,
+          "count": 30,
+          "gst": 277.81
         },
         "Tree/Shrub Trimming": {
           "revenue": 198.98,
@@ -305,10 +305,10 @@
     }
   },
   "AUDIT": {
-    "invoice_count": 584,
-    "sap_grand_total": 349604.43,
-    "combined_revenue": 349604.43,
-    "combined_gst": 16647.79,
+    "invoice_count": 674,
+    "sap_grand_total": 354221.02,
+    "combined_revenue": 354221.02,
+    "combined_gst": 16867.64,
     "refund_total": 993.41,
     "service_credit_total": 0.0,
     "refund_rows": [
@@ -346,7 +346,7 @@
     "service_credit_rows": [],
     "detail_errors": [],
     "out_of_window": [],
-    "month_by_control": 173,
+    "month_by_control": 175,
     "contract_version": "2026-10-14.1",
     "refund_source": "verified_invoice_refund_lines",
     "prepay_classification": "prepayment_applied_invoices_display_only",
