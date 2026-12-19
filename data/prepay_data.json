@@ -81,16 +81,16 @@
       "active_total": 106058.29
     },
     "Dec 2026": {
-      "prepayment_count": 19,
-      "prepayment_total": 18602.05,
+      "prepayment_count": 21,
+      "prepayment_total": 21398.99,
       "applied_amount": 1917.07,
       "refunds_issued": 0.0,
-      "net_collected": 18602.05,
-      "still_unused": 16684.98,
+      "net_collected": 21398.99,
+      "still_unused": 19481.92,
       "by_method": {
         "Authorize.net": {
-          "amount": 10510.5,
-          "count": 10
+          "amount": 13307.44,
+          "count": 12
         },
         "MasterCard": {
           "amount": 1039.5,
@@ -105,15 +105,15 @@
           "count": 6
         }
       },
-      "active_count": 18,
-      "active_total": 18331.59
+      "active_count": 20,
+      "active_total": 21128.53
     }
   },
   "DIRECT": {
     "Nov 2026": {
-      "invoice_count": 255,
-      "total": 212208.19,
-      "gst_total": 10105.13,
+      "invoice_count": 256,
+      "total": 213374.01,
+      "gst_total": 10160.65,
       "refund_total": 0.0,
       "service_credit_total": 0.0,
       "services": {
@@ -148,9 +148,9 @@
           "gst": 97.5
         },
         "Property Maintenance": {
-          "revenue": 83464.21,
-          "count": 98,
-          "gst": 3974.43
+          "revenue": 84630.03,
+          "count": 99,
+          "gst": 4029.95
         },
         "Fall Clean-Up": {
           "revenue": 3911.13,
@@ -255,9 +255,9 @@
       }
     },
     "Dec 2026": {
-      "invoice_count": 397,
-      "total": 131095.12,
-      "gst_total": 6242.63,
+      "invoice_count": 420,
+      "total": 131520.11,
+      "gst_total": 6262.87,
       "refund_total": 0.0,
       "service_credit_total": 0.0,
       "services": {
@@ -267,24 +267,24 @@
           "gst": 3314.1
         },
         "Snow Removal - Plow": {
-          "revenue": 13506.0,
+          "revenue": 13326.45,
           "count": 45,
-          "gst": 643.2
+          "gst": 634.65
         },
         "Snow Removal - Shovel": {
-          "revenue": 2400.13,
-          "count": 40,
-          "gst": 114.28
+          "revenue": 2520.88,
+          "count": 43,
+          "gst": 120.03
         },
         "(Unknown)": {
           "revenue": 0.0,
-          "count": 226,
+          "count": 245,
           "gst": 0.0
         },
         "Snow Removal - Sanding": {
-          "revenue": 5833.81,
-          "count": 30,
-          "gst": 277.81
+          "revenue": 6317.6,
+          "count": 37,
+          "gst": 300.85
         },
         "Tree/Shrub Trimming": {
           "revenue": 198.98,
@@ -305,10 +305,10 @@
     }
   },
   "AUDIT": {
-    "invoice_count": 674,
-    "sap_grand_total": 354221.02,
-    "combined_revenue": 354221.02,
-    "combined_gst": 16867.64,
+    "invoice_count": 698,
+    "sap_grand_total": 355811.83,
+    "combined_revenue": 355811.83,
+    "combined_gst": 16943.4,
     "refund_total": 993.41,
     "service_credit_total": 0.0,
     "refund_rows": [
@@ -346,7 +346,7 @@
     "service_credit_rows": [],
     "detail_errors": [],
     "out_of_window": [],
-    "month_by_control": 175,
+    "month_by_control": 178,
     "contract_version": "2026-10-14.1",
     "refund_source": "verified_invoice_refund_lines",
     "prepay_classification": "prepayment_applied_invoices_display_only",
