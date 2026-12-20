@@ -310,7 +310,7 @@
     "combined_revenue": 355811.83,
     "combined_gst": 16943.4,
     "refund_total": 993.41,
-    "service_credit_total": 0.0,
+    "service_credit_total": 0,
     "refund_rows": [
       {
         "date": "2026-11-01",
